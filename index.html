@@ -389,7 +389,7 @@ $('#auth').onclick=()=>{
 };
 $('#ax').onclick=()=>$('#modal').classList.remove('open');
 const newId=()=>250000+Math.floor(Math.random()*9000);
-const GOOGLE_CLIENT_ID=''; // необязательно: Client ID из Google Cloud Console для настоящего входа через Google
+const GOOGLE_CLIENT_ID='706244943909-qijkqbugbqrrn336jm3aki6jm44bcu20.apps.googleusercontent.com'; //
 function setUser(u){user=u;sv('ln_user',user);ui();$('#modal').classList.remove('open')}
 const parseJwt=t=>{try{return JSON.parse(decodeURIComponent(escape(atob(t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')))))}catch(e){return null}};
 $('#gg').onclick=()=>setUser({id:newId(),name:'Гость',provider:'guest'});
